@@ -1,0 +1,508 @@
+{
+  "run_id": "20261117a",
+  "created": "2026-11-17T22:01:18-0800",
+  "complete": true,
+  "inference_final": false,
+  "inference_available": true,
+  "git_commit": "7a515617443e2c8d32f23fffa6be968841b2604a",
+  "git_dirty": true,
+  "config_sha256": "a70eec84c6ff57fa37dec1cbc40359f53051d2c543e407686ecf00a19932a8e5",
+  "models_sha256": "5fd8fd505e2901864626bad4e109c4af0eb13f79772130d86afbb5a820dbda60",
+  "input_manifest_sha256": "819a0dabde016314532a3bffd6e157764aff8dd8a2dda2d857eff4a530b6c8e4",
+  "estimator": {
+    "name": "WELCOM duvm",
+    "version": "3.60",
+    "date": "13October2021",
+    "duvm_sha256": "3ef8ead5603dc70bcd96475854111fed3646097c47aab95de04cc83369a6dc53",
+    "stata": "17 IC (born 14 Jun 2021)"
+  },
+  "seeds": {
+    "r_master": 20261117,
+    "stata_bootstrap": 20261117,
+    "stata_welcom_native": 20261117
+  },
+  "bootstrap": {
+    "target_main": 500,
+    "target_sensitivity": 100,
+    "completed_min": 4,
+    "completed_max": 100,
+    "failed": 1
+  },
+  "r": {
+    "version": "R version 4.5.1 (2025-06-13 ucrt)",
+    "packages": {
+      "data.table": "1.17.8",
+      "haven": "2.5.5",
+      "yaml": "2.3.10",
+      "digest": "0.6.37",
+      "jsonlite": "2.0.0",
+      "stringi": "1.8.7",
+      "ggplot2": "4.0.3",
+      "knitr": "1.50",
+      "rmarkdown": "2.29",
+      "kableExtra": "1.4.0",
+      "bookdown": "0.45",
+      "tinytex": "0.59"
+    }
+  },
+  "estimation_data": [
+    {
+      "file": "data/processed/estimation/est_broad_sb_combined.dta",
+      "sha256": "848ff1a80b764a7af3ba26f6c4b657b8d87009e17c7bdffbe6b46fb779d8c644"
+    },
+    {
+      "file": "data/processed/estimation/est_broad_sb_home.dta",
+      "sha256": "c7453768f334b18f475fa7e87103df17d15c4c98d454d984ecc3f9fd1eda5fe2"
+    },
+    {
+      "file": "data/processed/estimation/est_coded_only_combined.dta",
+      "sha256": "d517e2b46a6aa2da626208fae1255c9103668300174b1e50f8bd3333ee5bdaaa"
+    },
+    {
+      "file": "data/processed/estimation/est_coded_only_home.dta",
+      "sha256": "3e0ac55966544fd200edafff6a54f1281e51dec34119419fd8af0271e19a83a7"
+    },
+    {
+      "file": "data/processed/estimation/est_primary_combined.dta",
+      "sha256": "816610e4d423ee066c2075f50c60450d4ab879cac905193e9b4bfb0d4ada8ed8"
+    },
+    {
+      "file": "data/processed/estimation/est_primary_home.dta",
+      "sha256": "3e0ac55966544fd200edafff6a54f1281e51dec34119419fd8af0271e19a83a7"
+    },
+    {
+      "file": "data/processed/estimation/est_recall_design_combined.dta",
+      "sha256": "50fad1ac2aeeaf5c40de5d285796d94d3a7ddbbea62f1a1b47396a44bb271fc7"
+    },
+    {
+      "file": "data/processed/estimation/est_recall_design_home.dta",
+      "sha256": "4348388d0374664f075732ce3b11da8d605ccdb517f0a707b6e0e6428348bf02"
+    },
+    {
+      "file": "data/processed/estimation/est_units_direct_combined.dta",
+      "sha256": "c28c0134c223c5e4f665691d656cb543972ede747bde0c8b6a3a867276330ac9"
+    },
+    {
+      "file": "data/processed/estimation/est_units_direct_home.dta",
+      "sha256": "64053406107467f2022a2011f8b973b83d7778b2565b8c74503a0b3f757c8912"
+    }
+  ],
+  "estimates": [
+    {
+      "file": "output/estimates/20261117a/bootstrap_status.csv",
+      "sha256": "740bef121368123f8f961fbdd1abf0d8aec85204280410aab31cef290dda7ce1"
+    },
+    {
+      "file": "output/estimates/20261117a/covariance_long.csv",
+      "sha256": "b5771dbd707cefc44057d1ef38466c80ae684990ddbcc12d640072e5b687dc83"
+    },
+    {
+      "file": "output/estimates/20261117a/estimates_long.csv",
+      "sha256": "9c69615bc2bf949817299b5fce955f680ce2abeeb2053979fdda5ae9d5a134b3"
+    },
+    {
+      "file": "output/estimates/20261117a/model_goods.csv",
+      "sha256": "3a035dd9e671d520bba7bd8fc5ec1c65714c333dc1888f1c4e65e3093be2fba1"
+    },
+    {
+      "file": "output/estimates/20261117a/model_meta.csv",
+      "sha256": "c6f4d3babcba491d0b3ecd1e665bd6c2ea8866ef78213609ea6d552834497896"
+    },
+    {
+      "file": "output/estimates/20261117a/models_summary.csv",
+      "sha256": "a7a3d6d8b0ffe45837deaa72fb82255523d595e5408e12d998d7dd1f3b6bdfd0"
+    },
+    {
+      "file": "output/estimates/20261117a/point_long.csv",
+      "sha256": "ece9446f6adfa4a2aad16fb4fa14afe65cad0afedec3e15eb07b56177ddb6059"
+    },
+    {
+      "file": "output/estimates/20261117a/results_labelled.csv",
+      "sha256": "3bb4b2056c3b308fcf3ff7d1d009b03e28ffe8098bd4aae11a91647d2b26587f"
+    },
+    {
+      "file": "output/estimates/20261117a/spec_differences.csv",
+      "sha256": "7d5fcdb2c0b2ba8818a64711c67b512d334fb4ff728cb7c42637eae62dc0d9ce"
+    },
+    {
+      "file": "output/estimates/20261117a/welcom_native.csv",
+      "sha256": "68c7e11a3e97fd25093166fc74eb64b7b3e1e2cf12ba43cde6b68973d77652f8"
+    }
+  ],
+  "tables": [
+    {
+      "file": "output/tables/20261117a/measurement_coverage.csv",
+      "sha256": "8682f594239b6ba4520b971bf5e1a8170b39d5ccfd1c91323cb6393194dcf7da"
+    },
+    {
+      "file": "output/tables/20261117a/sample_flow.csv",
+      "sha256": "92f3bd6d657c9db8e0b8128f37e80dc9d3c0c28578045da6de48d8d04a51d600"
+    },
+    {
+      "file": "output/tables/20261117a/table_completeness.csv",
+      "sha256": "be241ddd51d8112d8a95fea48dd84a7a49844b7dc23bcf71ef20247feda242a6"
+    },
+    {
+      "file": "output/tables/20261117a/table_completeness_summary.csv",
+      "sha256": "73ab780c98f731312e58e94253cb004479731fc02b643801a6e2397980e7d154"
+    },
+    {
+      "file": "output/tables/20261117a/table1_demographics.csv",
+      "sha256": "63a9ed216d159f74305bf34dc9f134fbf609e49dfac2a73720a6e2702b13fa30"
+    },
+    {
+      "file": "output/tables/20261117a/table1_demographics.tex",
+      "sha256": "63f16629f1feb2f9eb093c08943cbdbc9fde6f7e2cfeaad69793fe0635412659"
+    },
+    {
+      "file": "output/tables/20261117a/table1_notes.csv",
+      "sha256": "0a974801cfea0c52065f1f6de0bab93abd7321d92ec96abde964e538ac8a6919"
+    },
+    {
+      "file": "output/tables/20261117a/table2_consumption.csv",
+      "sha256": "b0696484ea488bcc66474ea9ca06941fb3f6a67204ea0cdf94a0d496ccfeb33c"
+    },
+    {
+      "file": "output/tables/20261117a/table2_consumption.tex",
+      "sha256": "a951a6f4bb6d65fb603a955f66b047370847b7db8662d986b925ec6b57751e55"
+    },
+    {
+      "file": "output/tables/20261117a/table3_own_price.csv",
+      "sha256": "2c7b1c4ef6da358f19a5ecb3bac8a5ad421e9132e8101643fe13cf182b6f1ba0"
+    },
+    {
+      "file": "output/tables/20261117a/table3_own_price.tex",
+      "sha256": "dd42f0e9c36b294e605647de0d0bb3df3485f7aa5e0285c7a914fde70e2d6e60"
+    },
+    {
+      "file": "output/tables/20261117a/table4_terciles.csv",
+      "sha256": "32058dc03936420f8d875756f3df4e3329d7a8a3260bc971ad281d2f77295170"
+    },
+    {
+      "file": "output/tables/20261117a/table4_terciles.tex",
+      "sha256": "d55b19bd49885b846cd5acd22a64fd3e285a619661def7dbfed01f6253078114"
+    },
+    {
+      "file": "output/tables/20261117a/table5_price_matrix.csv",
+      "sha256": "a7485bedbaec85dd9c4b652a1258d84e6f2b65d4bfaa3fb9beae3b1f9871827e"
+    },
+    {
+      "file": "output/tables/20261117a/table5_price_matrix.tex",
+      "sha256": "9866efd0a6676c6b3e11163d1a254c2716271414feaf6c5f767a5332eb331fd4"
+    },
+    {
+      "file": "output/tables/20261117a/table6_expenditure.csv",
+      "sha256": "8735bd4cbf61b87264d783ff00ba7b44f3ff1502fda73ccce1d9bb2aa4829bf2"
+    },
+    {
+      "file": "output/tables/20261117a/table6_expenditure.tex",
+      "sha256": "dbde73d789a33f3858bf6923b3146d06861de42ffd88371b758693d3ad986725"
+    },
+    {
+      "file": "output/tables/20261117a/tableA1_sample_flow.csv",
+      "sha256": "92f3bd6d657c9db8e0b8128f37e80dc9d3c0c28578045da6de48d8d04a51d600"
+    },
+    {
+      "file": "output/tables/20261117a/tableA1_sample_flow.tex",
+      "sha256": "db33b7d720cf9de53f0f5f092ecaea9ff279fc976d2ca4535c225d61179f68ca"
+    },
+    {
+      "file": "output/tables/20261117a/tableA2_measurement_coverage.csv",
+      "sha256": "747cdad12f6e7a767c5fbc22682783dc360e880b40a66bc21fe53ba292db7106"
+    },
+    {
+      "file": "output/tables/20261117a/tableA2_measurement_coverage.tex",
+      "sha256": "9c2a436968ca25b31ca865f9da1ebf4468849b467931a607be4b76de0bfd08e1"
+    },
+    {
+      "file": "output/tables/20261117a/tableA3_sensitivity_own_price.csv",
+      "sha256": "d87babc70d91cf6a538e23aa3ae486a318d2fd5882011518a38a22b1b857e20a"
+    },
+    {
+      "file": "output/tables/20261117a/tableA3_sensitivity_own_price.tex",
+      "sha256": "d97d02a15001a1c75d8b07fe87bcefdadeb297e06f10af3775c9d5478cb386c7"
+    },
+    {
+      "file": "output/tables/20261117a/tableA4_sensitivity_expenditure.csv",
+      "sha256": "007db9767368605c8920e9763d956ca7d54bd5541f1cb6ae70ca4973747e92a0"
+    },
+    {
+      "file": "output/tables/20261117a/tableA4_sensitivity_expenditure.tex",
+      "sha256": "b5d3fd0c3b234110148eeb0f328bed1067d5a606bb728c0de7fdee18ebb5ea73"
+    },
+    {
+      "file": "output/tables/20261117a/tableA5_price_clusters.csv",
+      "sha256": "3fd318d808536758d21dae7c6c31de42a4f78564a378bf7dd2834767a94b2372"
+    },
+    {
+      "file": "output/tables/20261117a/tableA5_price_clusters.tex",
+      "sha256": "022ee0c55ff1fd0de0341a7e087edae92421b41de84f9ba292fb7450ce5e7dca"
+    },
+    {
+      "file": "output/tables/20261117a/tableA6_model_summary.csv",
+      "sha256": "d86234f2261d16950e5efed94f00c72d40efedf4e7c332358acfd684c2687ad2"
+    },
+    {
+      "file": "output/tables/20261117a/tableA6_model_summary.tex",
+      "sha256": "be4b515bf737327d9ed10a70183318cfadae1df9f232d4d7722d3f13d67476ba"
+    },
+    {
+      "file": "output/tables/20261117a/tableA7_confidence_intervals.csv",
+      "sha256": "07f5d215c5f7192d7d6cc4adf56bb85547ec6332fc04fe680ffb09bfe79dd107"
+    },
+    {
+      "file": "output/tables/20261117a/tableA7_confidence_intervals.tex",
+      "sha256": "38d832f3a85e76c8a8d1e835945f148789a13de7013970fe13953e7656c7c369"
+    },
+    {
+      "file": "output/tables/20261117a/tableA8_welcom_native_se.csv",
+      "sha256": "30397f3ad07b6f70c88503a24d935d6ad936aff0517da8c075d20e31890284f2"
+    },
+    {
+      "file": "output/tables/20261117a/tableA8_welcom_native_se.tex",
+      "sha256": "ba58f707134534e15de22e074b3720ec2f8b5650c85c491052cc52df8f5f1d52"
+    }
+  ],
+  "figures": [
+    {
+      "file": "output/figures/20261117a/fig1_own_price_specs.pdf",
+      "sha256": "f8026b96f136eab3fc41a15b31b771cba5347206ebcafa5725ebc48a341d87e4"
+    },
+    {
+      "file": "output/figures/20261117a/fig2_expenditure_specs.pdf",
+      "sha256": "8d23be1ceb99c271d4314981dab2ebaced67a3cebebdac785f6fceffb1dc511c"
+    },
+    {
+      "file": "output/figures/20261117a/fig3_unit_values.pdf",
+      "sha256": "d457d48cd07db19c739341e4cf610bc545d09cb1c3a2680c0518f1aa92b98899"
+    }
+  ],
+  "stage_manifests": [
+    {
+      "run_id": "20261117a",
+      "stage": "consumption",
+      "timestamp": "2026-11-17T20:15:35-0800",
+      "r_version": "R version 4.5.1 (2025-06-13 ucrt)",
+      "platform": "x86_64-w64-mingw32",
+      "packages": {
+        "data.table": "1.17.8",
+        "haven": "2.5.5",
+        "yaml": "2.3.10",
+        "digest": "0.6.37",
+        "jsonlite": "2.0.0",
+        "stringi": "1.8.7",
+        "ggplot2": "4.0.3",
+        "knitr": "1.50",
+        "rmarkdown": "2.29",
+        "kableExtra": "1.4.0",
+        "bookdown": "0.45",
+        "tinytex": "0.59"
+      },
+      "git_commit": "7a515617443e2c8d32f23fffa6be968841b2604a",
+      "git_dirty": true,
+      "config_sha256": "13fa969c4bb45b6a0a974626a013fcc61e4fc7ce14d02a0fda960ffd15cd1f1d",
+      "models_sha256": "da5670ff3c05e177ca0b61da0b5fa4e18587bdb2f2bb7fd63fcb6ad63a2b6d45",
+      "input_manifest_sha256": "819a0dabde016314532a3bffd6e157764aff8dd8a2dda2d857eff4a530b6c8e4",
+      "seeds": {
+        "r_master": 20261117,
+        "stata_bootstrap": 20261117,
+        "stata_welcom_native": 20261117
+      }
+    },
+    {
+      "run_id": "20261117a",
+      "stage": "households",
+      "timestamp": "2026-11-17T19:58:17-0800",
+      "r_version": "R version 4.5.1 (2025-06-13 ucrt)",
+      "platform": "x86_64-w64-mingw32",
+      "packages": {
+        "data.table": "1.17.8",
+        "haven": "2.5.5",
+        "yaml": "2.3.10",
+        "digest": "0.6.37",
+        "jsonlite": "2.0.0",
+        "stringi": "1.8.7",
+        "ggplot2": "4.0.3",
+        "knitr": "1.50",
+        "rmarkdown": "2.29",
+        "kableExtra": "1.4.0",
+        "bookdown": "0.45",
+        "tinytex": "0.59"
+      },
+      "git_commit": "7a515617443e2c8d32f23fffa6be968841b2604a",
+      "git_dirty": true,
+      "config_sha256": "9402ce048c8bb2afd2eae67e1dd8f19fe4df33c40ccf746754d258263e15f95f",
+      "models_sha256": "da5670ff3c05e177ca0b61da0b5fa4e18587bdb2f2bb7fd63fcb6ad63a2b6d45",
+      "input_manifest_sha256": "819a0dabde016314532a3bffd6e157764aff8dd8a2dda2d857eff4a530b6c8e4",
+      "seeds": {
+        "r_master": 20261117,
+        "stata_bootstrap": 20261117,
+        "stata_welcom_native": 20261117
+      }
+    },
+    {
+      "run_id": "20261117a",
+      "stage": "load",
+      "timestamp": "2026-11-17T19:58:07-0800",
+      "r_version": "R version 4.5.1 (2025-06-13 ucrt)",
+      "platform": "x86_64-w64-mingw32",
+      "packages": {
+        "data.table": "1.17.8",
+        "haven": "2.5.5",
+        "yaml": "2.3.10",
+        "digest": "0.6.37",
+        "jsonlite": "2.0.0",
+        "stringi": "1.8.7",
+        "ggplot2": "4.0.3",
+        "knitr": "1.50",
+        "rmarkdown": "2.29",
+        "kableExtra": "1.4.0",
+        "bookdown": "0.45",
+        "tinytex": "0.59"
+      },
+      "git_commit": "7a515617443e2c8d32f23fffa6be968841b2604a",
+      "git_dirty": true,
+      "config_sha256": "9402ce048c8bb2afd2eae67e1dd8f19fe4df33c40ccf746754d258263e15f95f",
+      "models_sha256": "da5670ff3c05e177ca0b61da0b5fa4e18587bdb2f2bb7fd63fcb6ad63a2b6d45",
+      "input_manifest_sha256": "819a0dabde016314532a3bffd6e157764aff8dd8a2dda2d857eff4a530b6c8e4",
+      "seeds": {
+        "r_master": 20261117,
+        "stata_bootstrap": 20261117,
+        "stata_welcom_native": 20261117
+      }
+    },
+    {
+      "run_id": "20261117a",
+      "stage": "manuscript",
+      "timestamp": "2026-11-17T22:00:26-0800",
+      "r_version": "R version 4.5.1 (2025-06-13 ucrt)",
+      "platform": "x86_64-w64-mingw32",
+      "packages": {
+        "data.table": "1.17.8",
+        "haven": "2.5.5",
+        "yaml": "2.3.10",
+        "digest": "0.6.37",
+        "jsonlite": "2.0.0",
+        "stringi": "1.8.7",
+        "ggplot2": "4.0.3",
+        "knitr": "1.50",
+        "rmarkdown": "2.29",
+        "kableExtra": "1.4.0",
+        "bookdown": "0.45",
+        "tinytex": "0.59"
+      },
+      "git_commit": "7a515617443e2c8d32f23fffa6be968841b2604a",
+      "git_dirty": true,
+      "config_sha256": "a70eec84c6ff57fa37dec1cbc40359f53051d2c543e407686ecf00a19932a8e5",
+      "models_sha256": "5fd8fd505e2901864626bad4e109c4af0eb13f79772130d86afbb5a820dbda60",
+      "input_manifest_sha256": "819a0dabde016314532a3bffd6e157764aff8dd8a2dda2d857eff4a530b6c8e4",
+      "seeds": {
+        "r_master": 20261117,
+        "stata_bootstrap": 20261117,
+        "stata_welcom_native": 20261117
+      }
+    },
+    {
+      "run_id": "20261117a",
+      "stage": "prices",
+      "timestamp": "2026-11-17T20:41:40-0800",
+      "r_version": "R version 4.5.1 (2025-06-13 ucrt)",
+      "platform": "x86_64-w64-mingw32",
+      "packages": {
+        "data.table": "1.17.8",
+        "haven": "2.5.5",
+        "yaml": "2.3.10",
+        "digest": "0.6.37",
+        "jsonlite": "2.0.0",
+        "stringi": "1.8.7",
+        "ggplot2": "4.0.3",
+        "knitr": "1.50",
+        "rmarkdown": "2.29",
+        "kableExtra": "1.4.0",
+        "bookdown": "0.45",
+        "tinytex": "0.59"
+      },
+      "git_commit": "7a515617443e2c8d32f23fffa6be968841b2604a",
+      "git_dirty": true,
+      "config_sha256": "3be35c84a0514d2bae4c368b3dba307e0c86074a9d1dafd2e93dd379345cc9e9",
+      "models_sha256": "5fd8fd505e2901864626bad4e109c4af0eb13f79772130d86afbb5a820dbda60",
+      "input_manifest_sha256": "819a0dabde016314532a3bffd6e157764aff8dd8a2dda2d857eff4a530b6c8e4",
+      "seeds": {
+        "r_master": 20261117,
+        "stata_bootstrap": 20261117,
+        "stata_welcom_native": 20261117
+      }
+    },
+    {
+      "run_id": "20261117a",
+      "stage": "report",
+      "timestamp": "2026-11-17T22:00:18-0800",
+      "r_version": "R version 4.5.1 (2025-06-13 ucrt)",
+      "platform": "x86_64-w64-mingw32",
+      "packages": {
+        "data.table": "1.17.8",
+        "haven": "2.5.5",
+        "yaml": "2.3.10",
+        "digest": "0.6.37",
+        "jsonlite": "2.0.0",
+        "stringi": "1.8.7",
+        "ggplot2": "4.0.3",
+        "knitr": "1.50",
+        "rmarkdown": "2.29",
+        "kableExtra": "1.4.0",
+        "bookdown": "0.45",
+        "tinytex": "0.59"
+      },
+      "git_commit": "7a515617443e2c8d32f23fffa6be968841b2604a",
+      "git_dirty": true,
+      "config_sha256": "a70eec84c6ff57fa37dec1cbc40359f53051d2c543e407686ecf00a19932a8e5",
+      "models_sha256": "5fd8fd505e2901864626bad4e109c4af0eb13f79772130d86afbb5a820dbda60",
+      "input_manifest_sha256": "819a0dabde016314532a3bffd6e157764aff8dd8a2dda2d857eff4a530b6c8e4",
+      "seeds": {
+        "r_master": 20261117,
+        "stata_bootstrap": 20261117,
+        "stata_welcom_native": 20261117
+      }
+    },
+    {
+      "run_id": "20261117a",
+      "stage": "validate",
+      "timestamp": "2026-11-17T21:08:20-0800",
+      "r_version": "R version 4.5.1 (2025-06-13 ucrt)",
+      "platform": "x86_64-w64-mingw32",
+      "packages": {
+        "data.table": "1.17.8",
+        "haven": "2.5.5",
+        "yaml": "2.3.10",
+        "digest": "0.6.37",
+        "jsonlite": "2.0.0",
+        "stringi": "1.8.7",
+        "ggplot2": "4.0.3",
+        "knitr": "1.50",
+        "rmarkdown": "2.29",
+        "kableExtra": "1.4.0",
+        "bookdown": "0.45",
+        "tinytex": "0.59"
+      },
+      "git_commit": "7a515617443e2c8d32f23fffa6be968841b2604a",
+      "git_dirty": true,
+      "config_sha256": "3be35c84a0514d2bae4c368b3dba307e0c86074a9d1dafd2e93dd379345cc9e9",
+      "models_sha256": "5fd8fd505e2901864626bad4e109c4af0eb13f79772130d86afbb5a820dbda60",
+      "input_manifest_sha256": "819a0dabde016314532a3bffd6e157764aff8dd8a2dda2d857eff4a530b6c8e4",
+      "seeds": {
+        "r_master": 20261117,
+        "stata_bootstrap": 20261117,
+        "stata_welcom_native": 20261117
+      }
+    }
+  ],
+  "completeness": {
+    "required_cells": 397,
+    "available": 329,
+    "not_estimable": 60,
+    "not_measured": 8,
+    "missing_inference": 0,
+    "missing": 0,
+    "primary_estimates_consistent_across_tables": true
+  }
+}
