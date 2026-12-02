@@ -7,9 +7,20 @@
 /data-raw/
 !data-raw/**/*.md
 
+# --- Large household-level files flagged by GitHub ---
+/data/interim/01_import/households.rds
+/data/interim/01_import/urb_meals_hh.rds
+/data/interim/01_import/urb_meals_personal.rds
+/data/interim/01_import/urb_personal.rds
+/data/interim/01_import/lessfreq_items.rds
+/data/interim/01_import/urb_capc.rds
+/data/interim/01_import/urb_diary.rds
+/data/interim/03_consumption/transactions.rds
+/data/interim/03_consumption/transactions_raw.rds
+/data/interim/01_import/persons.rds
+/data/interim/04_prices/household_category.rds
+
 # --- Household-level data: interim, processed, estimation samples, bootstrap intermediates ---
-/data/interim/**
-/data/processed/**
 !/data/**/README.md
 !/data/**/.gitkeep
 
